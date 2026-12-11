@@ -1,22 +1,20 @@
 import { useState, useRef, useCallback } from "react";
-import content from "../../../contents/navbar/navbar.json";
-import heroContent from "../../../contents/hero/hero.json";
 import { useSmartHeader } from "../../../hooks/useSmartHeader";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import BrandLogo from "../../Elements/Logo";
 import Navbar from "../../Fragments/Navbar";
 import Sidebar from "../../Fragments/Navbar/Sidebar";
 
-function Header() {
+function Header({ data, heroId = "hero" }) {
   const [isOpen, setIsOpen] = useState(false);
   const menuButtonRef = useRef(null);
 
-  const { logo, navlinks, buttons } = content.navbar;
+  const { logo = {}, navlinks = [], buttons = [] } = data || {};
   const primaryBtn = buttons[0];
   const partnershipBtn = buttons[1];
 
   const isVisible = useSmartHeader({
-    heroId: heroContent?.hero?.id || "hero",
+    heroId,
     isMenuOpen: isOpen,
   });
 

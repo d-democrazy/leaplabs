@@ -1,10 +1,9 @@
-import content from "../../../contents/gallery/gallery.json";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import Headline from "../../Elements/Headline";
 import Button from "../../Elements/Buttons";
 
-function Gallery() {
-  const { id, headline, highlights, button, items } = content.gallery;
+function Gallery({ data }) {
+  const { id, headline, highlights = [], button, items = [] } = data || {};
   const handleNavigate = useSectionNavigation();
 
   const getGridCellBorder = (index) => {

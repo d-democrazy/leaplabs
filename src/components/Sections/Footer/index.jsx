@@ -1,18 +1,17 @@
-import content from "../../../contents/footer/footer.json";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import FooterBrand from "./FooterBrand";
 import FooterColumns from "./FooterColumns";
 import FooterContact from "./FooterContact";
 import FooterBottom from "./FooterBottom";
 
-function Footer() {
+function Footer({ data }) {
   const {
     id = "footer",
     brand,
     columns = [],
     contact,
     bottomBar,
-  } = content.footer || {};
+  } = data || {};
 
   const handleNavigate = useSectionNavigation();
 

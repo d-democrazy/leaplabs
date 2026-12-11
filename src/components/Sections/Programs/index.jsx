@@ -1,18 +1,17 @@
-import content from "../../../contents/programs/programs.json";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import Headline from "../../Elements/Headline";
 import Description from "../../Elements/Description";
 import Button from "../../Elements/Buttons";
 import Card from "../../Fragments/Card";
 
-function Programs() {
+function Programs({ data }) {
   const {
     id,
     headline,
     description,
     items = [],
     buttons = [],
-  } = content.programs || {};
+  } = data || {};
 
   const handleNavigate = useSectionNavigation();
 

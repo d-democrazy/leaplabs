@@ -1,11 +1,9 @@
-import content from "../../../contents/hero/hero.json";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import HeroContent from "./HeroContent";
 import Statistics from "./Statistics";
 
-function Hero() {
-  const { id, pills, headline, description, buttons, statistics } =
-    content.hero;
+function Hero({ data }) {
+  const { id, pills, headline, description, buttons, statistics } = data || {};
   const handleNavigate = useSectionNavigation();
 
   return (

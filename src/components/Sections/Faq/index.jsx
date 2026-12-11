@@ -1,5 +1,4 @@
 import { useState } from "react";
-import content from "../../../contents/faq/faq.json";
 import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
 import FaqHeader from "./FaqHeader";
 import FaqCta from "./FaqCta";
@@ -7,14 +6,14 @@ import FaqItem from "./FaqItem";
 
 const DESCRIPTION_KEYWORDS = ["Leap Labs"];
 
-function Faq() {
+function Faq({ data }) {
   const {
     id = "faq",
     headline,
     description,
     items = [],
     cta,
-  } = content.faq || {};
+  } = data || {};
 
   const [openIndex, setOpenIndex] = useState(0);
   const handleNavigate = useSectionNavigation();

@@ -1,15 +1,14 @@
-import content from "../../../contents/contributors/contributors.json";
 import Headline from "../../Elements/Headline";
 import Description from "../../Elements/Description";
 import ContributorRow from "./ContributorRow";
 
-function Contributor() {
+function Contributor({ data }) {
   const {
     id = "contributors",
     headline,
     description,
     items = [],
-  } = content.contributors || {};
+  } = data || {};
 
   if (!items || items.length === 0) return null;
 

@@ -1,16 +1,10 @@
-import content from "../../../contents/why-us/whyUs.json";
 import { useMarkdownModal } from "../../../hooks/useMarkdownModal";
 import Headline from "../../Elements/Headline";
 import Card from "../../Fragments/Card";
 import ArticleDialog from "../../Fragments/ArticleDialog";
 
-const articleFiles = import.meta.glob(
-  "../../../contents/why-us/articles/*.md",
-  { query: "?raw", import: "default", eager: true },
-);
-
-function WhyUs() {
-  const { id, headline, items = [] } = content.whyUs || {};
+function WhyUs({ data, articleFiles = {} }) {
+  const { id, headline, items = [] } = data || {};
   const { selectedItem, isOpen, openModal, closeModal } =
     useMarkdownModal(articleFiles);
 

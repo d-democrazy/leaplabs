@@ -1,13 +1,12 @@
-import content from "../../../contents/partners/partners.json";
 import { useMarqueeTicker } from "../../../hooks/useMarqueeTicker";
 import Headline from "../../Elements/Headline";
 
-function Partner({ speed = 1.5, pauseOnHover = true }) {
+function Partner({ data, speed = 1.5, pauseOnHover = true }) {
   const {
     id = "partners",
     headline = "Mitra Kami",
     items = [],
-  } = content.partners || {};
+  } = data || {};
 
   const { trackRef, tickerProps } = useMarqueeTicker({
     itemCount: items.length,
