@@ -1,0 +1,53 @@
+{
+  "faq": {
+    "id": "faq",
+    "headline": "Pertanyaan yang Sering Diajukan",
+    "description": "Temukan jawaban atas berbagai pertanyaan umum seputar program, metode belajar, dan pendaftaran di Leap Labs.",
+    "href": "#faq",
+    "items": [
+      {
+        "id": "faq-1",
+        "question": "Apakah anak saya harus memiliki latar belakang IT atau bisa coding sebelumnya?",
+        "answer": "Tidak perlu sama sekali. Program kami dirancang mulai dari tingkat pemula hingga mahir. Fokus utama kami bukan mencetak programmer secara instan, melainkan melatih cara berpikir logis dan pemecahan masalah (Computational Thinking) melalui pendekatan yang bertahap dan menyenangkan."
+      },
+      {
+        "id": "faq-2",
+        "question": "Mulai usia berapa anak bisa bergabung di Leap Labs?",
+        "answer": "Kami menerima siswa mulai usia 4 hingga 17 tahun (jenjang SD hingga SMA) yang dibagi ke dalam empat program sesuai tahap perkembangannya: Bricks (usia 4–7 tahun), Coding (usia 8–17 tahun), Mechanics (usia 8–17 tahun), dan Robotics (usia 10–17 tahun)."
+      },
+      {
+        "id": "faq-3",
+        "question": "Apakah kelas ini akan membuat anak terlalu sering menatap layar gawai (screen time)?",
+        "answer": "Tidak. Pembelajaran di Leap Labs menggabungkan aktivitas fisik (hands-on learning) seperti merakit komponen balok, mekanika, dan robotika dengan logika pemrograman. Anak diajak menjadi kreator teknologi yang aktif bereksplorasi, bukan sekadar pengguna gawai pasif."
+      },
+      {
+        "id": "faq-4",
+        "question": "Bagaimana metode pembelajaran yang diterapkan di kelas?",
+        "answer": "Kami menerapkan pendekatan Montessori Inspired dan STEAM Education (Science, Technology, Engineering, Art, dan Mathematics). Anak bebas mengeksplorasi ide dan belajar sesuai kecepatannya masing-masing dengan pendampingan hangat dari educator, sehingga proses belajar terasa seperti bermain yang bermakna."
+      },
+      {
+        "id": "faq-5",
+        "question": "Bagaimana orang tua dapat memantau perkembangan belajar anak?",
+        "answer": "Leap Labs mengadakan 4 kali evaluasi berkala (Quarterly Evaluations) dalam setahun serta sesi Demo Day tempat siswa mempresentasikan proyek dan karya yang telah mereka buat secara langsung."
+      },
+      {
+        "id": "faq-6",
+        "question": "Apakah tersedia kelas percobaan (Trial Class) sebelum mendaftar?",
+        "answer": "Ya, Bapak/Ibu dapat mendaftarkan Ananda untuk mengikuti sesi Trial Class terlebih dahulu agar anak bisa merasakan langsung pengalaman belajar di kelas sebelum memilih program reguler."
+      },
+      {
+        "id": "faq-7",
+        "question": "Apakah Leap Labs juga menyediakan program kerja sama untuk sekolah atau institusi?",
+        "answer": "Tentu. Selain kelas reguler untuk siswa, kami menyediakan Program Diklat Institusi serta layanan Pengembangan Sistem & Konsultasi bagi sekolah atau lembaga pendidikan yang ingin bermitra."
+      }
+    ],
+    "cta": {
+      "text": "Masih punya pertanyaan lain?",
+      "button": {
+        "label": "Hubungi Kami",
+        "href": "/contact",
+        "variant": "primary"
+      }
+    }
+  }
+}

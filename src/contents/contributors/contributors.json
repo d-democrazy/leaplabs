@@ -1,0 +1,98 @@
+{
+  "contributors": {
+    "id": "contributors",
+    "headline": "KONTRIBUTOR KAMI",
+    "description": "Conscious Intelligentsia dibalik suksesnya Leap Labs",
+    "href": "#contributors",
+    "items": [
+      {
+        "id": "angga-wp-sudarmanx",
+        "name": "ANGGA W. P. SUDARMAN",
+        "badges": ["Chief of Executive Officer"],
+        "roles": [
+          "Business Development",
+          "Human Resource Development",
+          "Public Relations"
+        ],
+        "image": {
+          "src": "/contributors/pfp.jpg",
+          "alt": "Foto Angga W. P. Sudarman"
+        },
+        "socials": [
+          {
+            "platform": "linkedin",
+            "url": "#"
+          },
+          {
+            "platform": "email",
+            "url": "mailto:#"
+          },
+          {
+            "platform": "instagram",
+            "url": "#"
+          }
+        ]
+      },
+      {
+        "id": "angga-wp-sudarman",
+        "name": "ANGGA W. P. SUDARMAN",
+        "badges": ["Chief of Academic Officer", "Chief of Technology Officer"],
+        "roles": [
+          "Software Engineer",
+          "Smart Contract Engineer",
+          "Curriculum Developer"
+        ],
+        "image": {
+          "src": "/contributors/bhre-pantheon.png",
+          "alt": "Foto Angga W. P. Sudarman"
+        },
+        "socials": [
+          {
+            "platform": "linkedin",
+            "url": "#"
+          },
+          {
+            "platform": "github",
+            "url": "#"
+          },
+          {
+            "platform": "x",
+            "url": "#"
+          }
+        ]
+      },
+      {
+        "id": "dimas-a-sudarman",
+        "name": "DIMAS A. SUDARMAN",
+        "badges": ["Chief of Marketing Officer", "Product Manager"],
+        "roles": [
+          "UI/UX Designer",
+          "Graphic Designer",
+          "Photographer & Videographer"
+        ],
+        "image": {
+          "src": "/contributors/foundry-banner.png",
+          "alt": "Foto Dimas A. Sudarman"
+        },
+        "socials": [
+          {
+            "platform": "linkedin",
+            "url": "#"
+          },
+          {
+            "platform": "email",
+            "url": "mailto:#"
+          },
+          {
+            "platform": "x",
+            "url": "#"
+          },
+          {
+            "platform": "instagram",
+            "url": "#"
+          }
+        ]
+      }
+    ]
+  }
+}

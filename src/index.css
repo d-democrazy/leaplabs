@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-code: "Google Sans Code", sans-serif;
+  --font-sans: "Google Sans Variable", sans-serif;
+  --color-black: #181818;
+  --color-white: #f9fafb;
+}
+
+@layer base {
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+}

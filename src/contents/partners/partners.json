@@ -1,0 +1,26 @@
+{
+  "partners": {
+    "id": "partners",
+    "headline": "Mitra Kami",
+    "items": [
+      {
+        "id": "surya-inspirasi",
+        "title": "Surya Inspirasi Schools - Kediri",
+        "logo": "/partners/surya-inspirasi.png",
+        "alt": "Logo Surya Inspirasi Schools - Kediri"
+      },
+      {
+        "id": "tahfidz-al-asyari",
+        "title": "Tahfidz Al Asyari Primary School - Kediri",
+        "logo": "/partners/tahfidz-al-asyari.png",
+        "alt": "Logo Tahfidz Al Asyari Primary School - Kediri"
+      },
+      {
+        "id": "sdit-al-azhar",
+        "title": "SDIT Al Azhar Kediri",
+        "logo": "/partners/sdit-al-azhar.png",
+        "alt": "Logo SDIT Al Azhar Kediri"
+      }
+    ]
+  }
+}

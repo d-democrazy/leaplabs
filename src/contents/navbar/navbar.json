@@ -1,0 +1,67 @@
+{
+  "navbar": {
+    "logo": {
+      "src": "/logo/logo-text.png",
+      "alt": "Brand Logo",
+      "href": "/"
+    },
+    "navlinks": [
+      {
+        "label": "Beranda",
+        "href": "#home"
+      },
+      {
+        "label": "Program",
+        "href": "#programs",
+        "dropdown": [
+          {
+            "label": "Bricks",
+            "tag": "Usia 4 - 7 tahun",
+            "href": "/programs/bricks"
+          },
+          {
+            "label": "Coding",
+            "tag": "Usia 8 - 17 tahun",
+            "href": "/programs/coding"
+          },
+          {
+            "label": "Mechanics",
+            "tag": "Usia 8 - 17 tahun",
+            "href": "/programs/mechanics"
+          },
+          {
+            "label": "Robotics",
+            "tag": "Usia 10 - 17 tahun",
+            "href": "/programs/robotics"
+          }
+        ]
+      },
+      {
+        "label": "Kurikulum",
+        "href": "/curriculum"
+      },
+      {
+        "label": "Tentang Kami",
+        "href": "/about-us"
+      },
+      {
+        "label": "Kontak",
+        "href": "/contact"
+      }
+    ],
+    "buttons": [
+      {
+        "id": "join-btn",
+        "label": "Daftar Sekarang",
+        "href": "/join",
+        "variant": "primary"
+      },
+      {
+        "id": "partnership-btn",
+        "label": "Partnership",
+        "href": "/partnership",
+        "variant": "secondary"
+      }
+    ]
+  }
+}

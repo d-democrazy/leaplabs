@@ -1,0 +1,38 @@
+{
+  "gallery": {
+    "id": "gallery",
+    "headline": "CLASSROOM EXPERIENCE",
+    "highlights": ["Hands-on learning", "Real projects", "Real growth"],
+    "button": {
+      "label": "Lihat Gallery",
+      "href": "/gallery",
+      "variant": "primary"
+    },
+    "items": [
+      {
+        "id": "gal-1",
+        "src": "/images/gallery/class-1.webp",
+        "alt": "Siswa merakit proyek robotika",
+        "caption": "Robotics Workshop"
+      },
+      {
+        "id": "gal-2",
+        "src": "/images/gallery/class-2.webp",
+        "alt": "Sesi coding bersama mentor",
+        "caption": "Coding Session"
+      },
+      {
+        "id": "gal-3",
+        "src": "/images/gallery/class-3.webp",
+        "alt": "Diskusi kelompok proyek digital",
+        "caption": "Team Collaboration"
+      },
+      {
+        "id": "gal-4",
+        "src": "/images/gallery/class-4.webp",
+        "alt": "Presentasi karya aplikasi siswa",
+        "caption": "Demo Day"
+      }
+    ]
+  }
+}

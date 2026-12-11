@@ -1,0 +1,37 @@
+{
+  "whyUs": {
+    "id": "why-us",
+    "headline": "Mengapa Harus\nLEAP LABS?",
+    "href": "#why-us",
+    "items": [
+      {
+        "id": "computational-thinking",
+        "icon": "Brain",
+        "title": "Computational Thinking",
+        "description": "Berpikir Logis, Pemecahan Masalah, Hadirkan Solusi untuk masa depan.",
+        "article": "src/contents/why-us/articles/computational-thinking.md"
+      },
+      {
+        "id": "steam-education",
+        "icon": "Atom",
+        "title": "STEAM Education",
+        "description": "Harmonisasi Science, Technology, Engineering, Art, dan Mathematics.",
+        "article": "src/contents/why-us/articles/steam-education.md"
+      },
+      {
+        "id": "montessori-inspired",
+        "icon": "Compass",
+        "title": "Montessori Inspired",
+        "description": "Pelajar mengeksplorasi ide dan menentukan bagaimana mereka belajar. Educator memberikan pendampingan dan arah.",
+        "article": "src/contents/why-us/articles/montessori-inspired.md"
+      },
+      {
+        "id": "unesco-vision",
+        "icon": "Globe",
+        "title": "UNESCO Vision",
+        "description": "Etika Kecerdasan Artificial, Pendidikan inklusif, dan perspektif global.",
+        "article": "src/contents/why-us/articles/unesco-vision.md"
+      }
+    ]
+  }
+}

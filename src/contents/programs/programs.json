@@ -1,0 +1,80 @@
+{
+  "programs": {
+    "id": "programs",
+    "headline": "Empat Program Satu Tujuan",
+    "description": "Kami percaya setiap anak memiliki potensi luar biasa. Karena itu, setiap program dirancang untuk menumbuhkan kreativitas, rasa ingin tahu, dan kepercayaan diri mereka.",
+    "href": "#programs",
+    "items": [
+      {
+        "id": "bricks",
+        "title": "BRICKS",
+        "description": "Ciptakan ide. Eksplorasi desain. Nyalakan kreativitas.",
+        "ageRange": "Untuk usia 4 - 7 tahun",
+        "image": {
+          "src": "/programs/bricks.webp",
+          "alt": "Program Bricks untuk usia 4 - 7 tahun"
+        },
+        "link": {
+          "label": "Lebih detail ->",
+          "href": "/programs/bricks"
+        }
+      },
+      {
+        "id": "coding",
+        "title": "CODING",
+        "description": "Mulai dari block coding hingga Python, dan terus berkembang lebih jauh.",
+        "ageRange": "Untuk usia 8 - 17 tahun",
+        "image": {
+          "src": "/programs/coding.webp",
+          "alt": "Program Coding untuk usia 8 - 17 tahun"
+        },
+        "link": {
+          "label": "Lebih detail ->",
+          "href": "/programs/coding"
+        }
+      },
+      {
+        "id": "mechanics",
+        "title": "MECHANICS",
+        "description": "Pelajari prinsip mekanika. Rancang, uji, dan berinovasi.",
+        "ageRange": "Untuk usia 8 - 17 tahun",
+        "image": {
+          "src": "/programs/mechanics.webp",
+          "alt": "Program Mechanics untuk usia 8 - 17 tahun"
+        },
+        "link": {
+          "label": "Lebih detail ->",
+          "href": "/programs/mechanics"
+        }
+      },
+      {
+        "id": "robotics",
+        "title": "ROBOTICS",
+        "description": "Wujudkan ide-ide anak melalui robot cerdas dan proyek dunia nyata.",
+        "ageRange": "Untuk usia 10 - 17 tahun",
+        "image": {
+          "src": "/programs/robotics.webp",
+          "alt": "Program Robotics untuk usia 10 - 17 tahun"
+        },
+        "link": {
+          "label": "Lebih detail ->",
+          "href": "/programs/robotics"
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "id": "left",
+        "label": "Program CCA / Ekstrakurikuler",
+        "href": "/cca",
+        "variant": "secondary"
+      },
+      {
+        "id": "right",
+        "label": "Program Diklat untuk Guru",
+        "href": "/training",
+        "variant": "secondary"
+      }
+    ]
+  }
+}

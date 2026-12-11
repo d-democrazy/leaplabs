@@ -1,0 +1,136 @@
+{
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "logo": {
+        "src": "public/logo/logo-text.png",
+        "alt": "Brand Logo",
+        "href": "/"
+      },
+      "name": "Leap Labs",
+      "tagline": "Pendidikan Teknologi untuk Anak",
+      "description": "Mempermudah Ananda belajar teknologi melalui pendekatan Montessori Inspired dan STEAM Education yang praktis serta menyenangkan."
+    },
+    "columns": [
+      {
+        "id": "programs",
+        "title": "Program",
+        "links": [
+          {
+            "label": "Bricks (4 - 7 tahun)",
+            "href": "/programs/bricks"
+          },
+          {
+            "label": "Coding (8 - 17 tahun)",
+            "href": "/programs/coding"
+          },
+          {
+            "label": "Mechanics (8 - 17 tahun)",
+            "href": "/programs/mechanics"
+          },
+          {
+            "label": "Robotics (10 - 17 tahun)",
+            "href": "/programs/robotics"
+          }
+        ]
+      },
+      {
+        "id": "navigation",
+        "title": "Navigasi",
+        "links": [
+          {
+            "label": "Beranda",
+            "href": "#home"
+          },
+          {
+            "label": "Mengapa Leap Labs?",
+            "href": "#why-us"
+          },
+          {
+            "label": "Kurikulum",
+            "href": "/curriculum"
+          },
+          {
+            "label": "Gallery",
+            "href": "/gallery"
+          },
+          {
+            "label": "Kontributor",
+            "href": "#contributors"
+          },
+          {
+            "label": "FAQ",
+            "href": "#faq"
+          }
+        ]
+      },
+      {
+        "id": "institusi",
+        "title": "Kemitraan & Layanan",
+        "links": [
+          {
+            "label": "Book Trial Class",
+            "href": "/trial-class"
+          },
+          {
+            "label": "Program CCA / Ekstrakurikuler",
+            "href": "/cca"
+          },
+          {
+            "label": "Program Diklat untuk Guru",
+            "href": "/training"
+          },
+          {
+            "label": "Pengembangan Sistem",
+            "href": "/dev"
+          },
+          {
+            "label": "Tentang Kami",
+            "href": "/about-us"
+          },
+          {
+            "label": "Kontak",
+            "href": "/contact"
+          }
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Hubungi Kami",
+      "address": "Kediri, Jawa Timur, Indonesia",
+      "email": "hello@leaplabs.id",
+      "phone": "+62 812-3456-7890",
+      "socials": [
+        {
+          "platform": "instagram",
+          "url": "#"
+        },
+        {
+          "platform": "linkedin",
+          "url": "#"
+        },
+        {
+          "platform": "x",
+          "url": "#"
+        },
+        {
+          "platform": "email",
+          "url": "mailto:hello@leaplabs.id"
+        }
+      ]
+    },
+    "bottomBar": {
+      "copyright": "© 2025 Leap Labs. All rights reserved.",
+      "legalLinks": [
+        {
+          "label": "Kebijakan Privasi",
+          "href": "/privacy-policy"
+        },
+        {
+          "label": "Syarat & Ketentuan",
+          "href": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}
