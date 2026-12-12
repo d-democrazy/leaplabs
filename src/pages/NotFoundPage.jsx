@@ -1,4 +1,4 @@
-import notFounData from "../contents/notFound/404.json";
+import notFounData from "../contents/notFound/notFound.json";
 import ErrorLayout from "../components/Layouts/ErrorLayout";
 
 function NotFoundPage() {
