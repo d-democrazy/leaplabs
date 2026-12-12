@@ -1,0 +1,16 @@
+{
+  "id": "not-found",
+  "code": "404",
+  "badge": "ERR_PAGE_NOT_FOUND",
+  "headline": "Halaman Tidak Ditemukan",
+  "description": "Maaf, halaman yang Anda cari tidak tersedia, telah dipindahkan, atau alamat URL yang dimasukkan salah.",
+  "buttons": [
+    {
+      "id": "back-home",
+      "label": "Kembali ke Beranda",
+      "href": "/",
+      "variant": "primary",
+      "icon": "←"
+    }
+  ]
+}

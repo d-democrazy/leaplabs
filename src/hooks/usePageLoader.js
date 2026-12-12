@@ -1,15 +1,16 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 
-export function useLoader({
-  loaderId = "app-loader",
+export function usePageLoader({
+  initialVisible = true,
+  appLoaderId = "app-loader",
   waitForFonts = true,
-  fadeDuration = 450,
+  fadeDuration = 400,
   minDuration = 0,
   autoDismiss = true,
 } = {}) {
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(initialVisible);
   const [isFadingOut, setIsFadingOut] = useState(false);
-  const [isVisible, setIsVisible] = useState(true);
+  const [isVisible, setIsVisible] = useState(initialVisible);
 
   const timerRef = useRef(null);
   const mountedRef = useRef(true);
@@ -28,7 +29,8 @@ export function useLoader({
     setIsLoading(false);
     setIsFadingOut(true);
 
-    const domLoader = loaderId ? document.getElementById(loaderId) : null;
+    // Only touches the static HTML splash screen if it still exists on initial boot
+    const domLoader = appLoaderId ? document.getElementById(appLoaderId) : null;
     if (domLoader) {
       domLoader.classList.add("fade-out");
     }
@@ -43,9 +45,10 @@ export function useLoader({
       }
       timerRef.current = null;
     }, fadeDuration);
-  }, [clearPendingTimer, fadeDuration, loaderId]);
+  }, [clearPendingTimer, fadeDuration, appLoaderId]);
 
   const show = useCallback(() => {
+    if (!mountedRef.current) return;
     clearPendingTimer();
     setIsLoading(true);
     setIsFadingOut(false);
@@ -61,11 +64,11 @@ export function useLoader({
   }, [clearPendingTimer]);
 
   useEffect(() => {
-    if (!autoDismiss) return;
+    if (!autoDismiss || !initialVisible) return;
 
     let cancelled = false;
 
-    const runDismiss = async () => {
+    const runAutoDismiss = async () => {
       const startTime = Date.now();
 
       if (waitForFonts && document.fonts?.ready) {
@@ -87,20 +90,18 @@ export function useLoader({
       }
     };
 
-    runDismiss();
+    runAutoDismiss();
 
     return () => {
       cancelled = true;
     };
-  }, [autoDismiss, waitForFonts, minDuration, dismiss]);
+  }, [autoDismiss, initialVisible, waitForFonts, minDuration, dismiss]);
 
   return {
     isLoading,
     isFadingOut,
     isVisible,
-    dismiss,
     show,
+    dismiss,
   };
 }
-
-export default useLoader;

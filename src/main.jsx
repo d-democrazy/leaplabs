@@ -4,11 +4,12 @@ import { BrowserRouter } from "react-router-dom";
 import "@fontsource-variable/google-sans";
 import "@fontsource/google-sans-code";
 import "./index.css";
-import LandingPage from "./pages/LandingPage";
+import App from "./App";
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
-      <LandingPage />
+      <App />
     </BrowserRouter>
   </StrictMode>,
 );

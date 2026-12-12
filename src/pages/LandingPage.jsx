@@ -1,7 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import LandingLayout from "../components/Layouts/LandingLayout";
-import { useLoader } from "../hooks/useLoader";
 import navbarContent from "../contents/navbar/navbar.json";
 import heroContent from "../contents/hero/hero.json";
 import programsContent from "../contents/programs/programs.json";
@@ -34,10 +33,6 @@ const landingData = {
 function LandingPage() {
   const { pathname, hash } = useLocation();
 
-  // Dismiss initial site loader once fonts & initial render are ready
-  useLoader();
-
-  // Handle hash and route scroll behavior
   useEffect(() => {
     if (hash) {
       const target = document.querySelector(hash);

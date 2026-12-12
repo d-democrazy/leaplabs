@@ -28,8 +28,8 @@ function Gallery({ data }) {
       id={id}
       className="scroll-mt-4 w-full px-4 sm:px-6 md:px-8 lg:px-10 min-[2560px]:px-24 py-8 sm:py-12 lg:py-14 min-[2560px]:py-20 min-[3840px]:py-24"
     >
-      <div className="mx-auto flex w-full max-w-360 min-[2560px]:max-w-[2000px] flex-col xl:flex-row items-stretch justify-between gap-8 sm:gap-10 lg:gap-12 xl:gap-10 min-[2560px]:gap-16 min-[3840px]:gap-24">
-        <div className="w-full xl:w-[30%] min-[2560px]:w-[28%] shrink-0 flex flex-col items-center text-center xl:items-start xl:text-left justify-between gap-6 sm:gap-8">
+      <div className="mx-auto flex w-full max-w-360 min-[2560px]:max-w-[2000px] flex-col xl:flex-row items-start justify-between gap-8 sm:gap-10 lg:gap-12 xl:gap-10 min-[2560px]:gap-16 min-[3840px]:gap-24">
+        <div className="w-full xl:w-[30%] min-[2560px]:w-[28%] shrink-0 xl:sticky xl:top-24 flex flex-col items-center text-center xl:items-start xl:text-left gap-5 sm:gap-6 min-[2560px]:gap-8">
           <div className="w-full flex flex-col items-center xl:items-start gap-3 sm:gap-4 min-[2560px]:gap-6">
             <Headline h2={headline} brace={false} align="left" />
 
