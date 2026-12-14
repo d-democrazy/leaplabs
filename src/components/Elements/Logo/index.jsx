@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useSectionNavigation } from "../../../hooks/useSectionNavigation";
+import { useSectionNavigation } from "@/hooks/useSectionNavigation";
 
 function BrandLogo(props) {
   const {

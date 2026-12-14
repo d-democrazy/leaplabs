@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import { Link } from "react-router-dom";
-import { useClickOutside } from "../../../hooks/useClickOutside";
+import { useClickOutside } from "@/hooks/useClickOutside";
 
 const SIZES = {
   sm: "text-xs",

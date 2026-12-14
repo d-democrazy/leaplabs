@@ -1,4 +1,4 @@
-import { Spinner } from "../../Elements/Spinner";
+import { Spinner } from "@/components/Elements/Spinner";
 
 export function PageLoader({
   isVisible = true,

@@ -1,5 +1,5 @@
-import Description from "../../Elements/Description";
-import Pill from "../../Elements/Pill";
+import Description from "@/components/Elements/Description";
+import Pill from "@/components/Elements/Pill";
 import { CARD_THEMES, ICON_MAP } from "./cardConfig";
 import CardTitle from "./CardTitle";
 import CardLink from "./CardLink";

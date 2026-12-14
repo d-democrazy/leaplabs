@@ -1,8 +1,8 @@
-import notFounData from "../contents/notFound/notFound.json";
-import ErrorLayout from "../components/Layouts/ErrorLayout";
+import notFoundData from "@/contents/not-found-page/not-found.json";
+import ErrorLayout from "@/components/Layouts/ErrorLayout";
 
 function NotFoundPage() {
-  return <ErrorLayout data={notFounData} />;
+  return <ErrorLayout data={notFoundData} />;
 }
 
 export default NotFoundPage;

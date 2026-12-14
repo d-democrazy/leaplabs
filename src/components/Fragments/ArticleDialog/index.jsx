@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { X } from "lucide-react";
-import { CARD_THEMES } from "../Card/cardConfig";
+import { CARD_THEMES } from "@/components/Fragments/Card/cardConfig";
 import ArticleDialogHeader from "./ArticleDialogHeader";
 import ArticleMarkdown from "./ArticleMarkdown";
 

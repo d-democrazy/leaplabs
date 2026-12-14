@@ -1,4 +1,4 @@
-import { ICON_MAP } from "../Card/cardConfig";
+import { ICON_MAP } from "@/components/Fragments/Card/cardConfig";
 
 function ArticleDialogHeader({ title, icon, theme }) {
   const IconComponent = typeof icon === "string" ? ICON_MAP[icon] : icon;

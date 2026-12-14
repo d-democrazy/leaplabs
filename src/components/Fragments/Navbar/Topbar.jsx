@@ -1,6 +1,6 @@
 import { HeartHandshake, Menu } from "lucide-react";
-import Button from "../../Elements/Buttons";
-import NavLink from "../../Elements/Navlinks";
+import Button from "@/components/Elements/Buttons";
+import NavLink from "@/components/Elements/Navlinks";
 
 function Topbar({
   navlinks,
