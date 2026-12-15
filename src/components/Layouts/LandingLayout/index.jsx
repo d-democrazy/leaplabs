@@ -1,17 +1,17 @@
-import DotBackground from "@/components/Background";
-import Header from "./Sections/Header";
-import Hero from "./Sections/Hero";
-import Programs from "./Sections/Programs";
-import WhyUs from "./Sections/WhyUs";
-import Partner from "./Sections/Partner";
-import Gallery from "./Sections/Gallery";
-import Contributor from "./Sections/Contributors";
-import Faq from "./Sections/Faq";
-import Footer from "./Sections/Footer";
+import { useEffect } from "react";
+import { useOutletContext } from "react-router-dom";
+import Hero from "../Sections/Hero";
+import Programs from "../Sections/Programs";
+import WhyUs from "../Sections/WhyUs";
+import Partner from "../Sections/Partner";
+import Gallery from "../Sections/Gallery";
+import Contributor from "../Sections/Contributors";
+import Faq from "../Sections/Faq";
 
 function LandingLayout({ data = {} }) {
+  const { setHeroId } = useOutletContext() || {};
+
   const {
-    header,
     hero,
     programs,
     whyUs,
@@ -20,13 +20,17 @@ function LandingLayout({ data = {} }) {
     gallery,
     contributors,
     faq,
-    footer,
   } = data;
 
+  useEffect(() => {
+    if (setHeroId) {
+      setHeroId(hero?.id || "hero");
+    }
+    return () => setHeroId?.("hero");
+  }, [hero?.id, setHeroId]);
+
   return (
-    <div className="relative min-h-screen">
-      <DotBackground />
-      <Header data={header} heroId={hero?.id} />
+    <>
       <Hero data={hero} />
       <Programs data={programs} />
       <WhyUs data={whyUs} articleFiles={whyUsArticles} />
@@ -34,8 +38,7 @@ function LandingLayout({ data = {} }) {
       <Gallery data={gallery} />
       <Contributor data={contributors} />
       <Faq data={faq} />
-      <Footer data={footer} />
-    </div>
+    </>
   );
 }
 

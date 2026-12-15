@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { usePageLoader } from "./hooks/usePageLoader";
 import { PageLoader } from "./components/Fragments/Loaders/PageLoader";
+import MainLayout from "./components/Layouts/MainLayout";
 import LandingPage from "./pages/LandingPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ComingSoonPage from "./pages/ComingSoonPage";
@@ -12,12 +13,11 @@ const COMING_SOON_ROUTES = [
   "/programs/coding",
   "/programs/mechanics",
   "/programs/robotics",
-  "/programs/curriculum",
+  "/curriculum",
   "/about-us",
   "/contact",
-  "partnership",
+  "/partnership",
   "/join",
-  "/register",
   "/trial-class",
   "/cca",
   "/training",
@@ -37,7 +37,6 @@ function App() {
   });
 
   useEffect(() => {
-    // Skip first mount since autoDismiss handles initial font & app boot loading
     if (isFirstMount.current) {
       isFirstMount.current = false;
       return;
@@ -55,7 +54,13 @@ function App() {
     <>
       <PageLoader isVisible={isVisible} isFadingOut={isFadingOut} />
       <Routes>
-        <Route path="/" element={<LandingPage />} />
+        {/* Pages WITH Header and Footer */}
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<LandingPage />} />
+          {/* Add future standard pages here */}
+        </Route>
+
+        {/* Pages WITHOUT Header and Footer */}
         {COMING_SOON_ROUTES.map((routePath) => (
           <Route
             key={routePath}
@@ -63,7 +68,6 @@ function App() {
             element={<ComingSoonPage />}
           />
         ))}
-        {/* Add future routes here; PageLoader will trigger automatically */}
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </>
