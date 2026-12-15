@@ -1,0 +1,16 @@
+{
+  "id": "coming-soon",
+  "code": "SOON",
+  "badge": "SYS_UNDER_DEVELOPMENT",
+  "headline": "Segera Hadir",
+  "description": "Halaman ini sedang dalam tahap pengembangan. Kami sedang menyiapkan sesuatu yang baru untuk Anda.\nSilakan kembali lagi dalam waktu dekat.",
+  "buttons": [
+    {
+      "id": "back-home",
+      "label": "Kembali ke Beranda",
+      "href": "/",
+      "variant": "primary",
+      "icon": "←"
+    }
+  ]
+}

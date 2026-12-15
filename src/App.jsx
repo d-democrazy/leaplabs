@@ -4,6 +4,25 @@ import { usePageLoader } from "./hooks/usePageLoader";
 import { PageLoader } from "./components/Fragments/Loaders/PageLoader";
 import LandingPage from "./pages/LandingPage";
 import NotFoundPage from "./pages/NotFoundPage";
+import ComingSoonPage from "./pages/ComingSoonPage";
+
+const COMING_SOON_ROUTES = [
+  "/programs",
+  "/programs/bricks",
+  "/programs/coding",
+  "/programs/mechanics",
+  "/programs/robotics",
+  "/programs/curriculum",
+  "/about-us",
+  "/contact",
+  "partnership",
+  "/join",
+  "/register",
+  "/trial-class",
+  "/cca",
+  "/training",
+  "/gallery",
+];
 
 function App() {
   const { pathname } = useLocation();
@@ -37,6 +56,13 @@ function App() {
       <PageLoader isVisible={isVisible} isFadingOut={isFadingOut} />
       <Routes>
         <Route path="/" element={<LandingPage />} />
+        {COMING_SOON_ROUTES.map((routePath) => (
+          <Route
+            key={routePath}
+            path={routePath}
+            element={<ComingSoonPage />}
+          />
+        ))}
         {/* Add future routes here; PageLoader will trigger automatically */}
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

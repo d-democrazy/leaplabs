@@ -12,7 +12,7 @@ function ErrorLayout({ data }) {
   return (
     <section
       id={id}
-      className="relative isolate scroll-mt-16 min-[2560px]:scroll-mt-20 w-full min-h-[calc(100svh-4.5rem)] flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 lg:px-10 min-[2560px]:px-24 min-[3840px]:px-32 py-12 sm:py-16 lg:py-20 min-[2560px]:py-28 min-[3840px]:py-36 text-center"
+      className="relative isolate w-full min-h-dvh flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 lg:px-10 min-[2560px]:px-24 min-[3840px]:px-32 py-8 sm:py-12 lg:py-16 min-[2560px]:py-24 min-[3840px]:py-32 text-center"
     >
       {/* Background Layer */}
       <DotBackground />
