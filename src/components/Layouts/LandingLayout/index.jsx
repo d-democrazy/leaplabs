@@ -1,12 +1,12 @@
 import { useEffect } from "react";
 import { useOutletContext } from "react-router-dom";
-import Hero from "../Sections/Hero";
-import Programs from "../Sections/Programs";
-import WhyUs from "../Sections/WhyUs";
-import Partner from "../Sections/Partner";
-import Gallery from "../Sections/Gallery";
-import Contributor from "../Sections/Contributors";
-import Faq from "../Sections/Faq";
+import Hero from "./Sections/Hero";
+import Programs from "./Sections/Programs";
+import WhyUs from "./Sections/WhyUs";
+import Partner from "./Sections/Partner";
+import Gallery from "./Sections/Gallery";
+import Contributor from "./Sections/Contributors";
+import Faq from "./Sections/Faq";
 
 function LandingLayout({ data = {} }) {
   const { setHeroId } = useOutletContext() || {};
