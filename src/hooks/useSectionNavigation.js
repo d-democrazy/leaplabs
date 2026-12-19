@@ -28,19 +28,21 @@ export function useSectionNavigation(onBeforeNavigate) {
         return;
       }
 
-      // Same-page hash anchor links
+      // Same-page hash anchor links (works on /, /coding, /mechanic, etc.)
       if (href.startsWith("#")) {
-        const targetUrl = `/${href}`;
-        if (pathname === "/" && hash === href) {
-          requestAnimationFrame(() => {
-            document
-              .querySelector(href)
-              ?.scrollIntoView({ behavior: "smooth" });
-          });
+        const targetElement = document.querySelector(href);
+
+        // If the target section exists on the current page, scroll directly to it
+        if (targetElement) {
+          targetElement.scrollIntoView({ behavior: "smooth" });
+          if (hash !== href) {
+            navigate(`${pathname}${href}`, { replace: true });
+          }
           return;
         }
 
-        navigate(targetUrl, { state: { scrollTrigger: Date.now() } });
+        // Fallback: navigate to home with the hash if section isn't on this page
+        navigate(`/${href}`, { state: { scrollTrigger: Date.now() } });
         return;
       }
 
