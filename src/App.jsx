@@ -6,12 +6,12 @@ import MainLayout from "./components/Layouts/MainLayout";
 import LandingPage from "./pages/LandingPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ComingSoonPage from "./pages/ComingSoonPage";
+import CodingPage from "./pages/CodingPage";
+import MechanicPage from "./pages/MechanicPage";
 
 const COMING_SOON_ROUTES = [
   "/programs",
   "/programs/bricks",
-  "/programs/coding",
-  "/programs/mechanics",
   "/programs/robotics",
   "/curriculum",
   "/about-us",
@@ -22,6 +22,7 @@ const COMING_SOON_ROUTES = [
   "/cca",
   "/training",
   "/gallery",
+  "/dev",
 ];
 
 function App() {
@@ -57,6 +58,8 @@ function App() {
         {/* Pages WITH Header and Footer */}
         <Route element={<MainLayout />}>
           <Route path="/" element={<LandingPage />} />
+          <Route path="/programs/coding" element={<CodingPage />} />
+          <Route path="/programs/mechanics" element={<MechanicPage />} />
           {/* Add future standard pages here */}
         </Route>
 
