@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import DotBackground from "@/components/Background";
-import Header from "@/components/Layouts/Sections/Header";
-import Footer from "@/components/Layouts/Sections/Footer";
+import Header from "@/components/Layouts/LandingLayout/Sections/Header";
+import Footer from "@/components/Layouts/LandingLayout/Sections/Footer";
 import navbarContent from "@/contents/landing-page/navbar/navbar.json";
 import footerContent from "@/contents/landing-page/footer/footer.json";
 
