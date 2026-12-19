@@ -1,0 +1,55 @@
+{
+  "codingHero": {
+    "id": "coding-hero",
+    "pill": "Untuk Usia 9 - 18 Tahun",
+    "headline": "CODING",
+    "tagline": "Dari Block Code (Scratch) hingga Penguasaan Bahasa Pemrograman Prosedural (Python)",
+    "description": "Bangun fondasi Computational Thinking dan kreativitas anak sejak dini melalui kurikulum terstruktur, proyek interaktif, dan bimbingan mentor berpengalaman.",
+    "buttons": [
+      {
+        "id": "enroll-btn",
+        "label": "Dapatkan Akses",
+        "href": "#biaya",
+        "variant": "primary"
+      },
+      {
+        "id": "consultation-btn",
+        "label": "Konsultasi Dulu",
+        "href": "#konsultasi",
+        "variant": "secondary"
+      }
+    ],
+    "bannerCards": [
+      {
+        "id": "project-1",
+        "studentInfo": {
+          "name": "Nama Siswa 1",
+          "school": "Asal Sekolah 1"
+        },
+        "studentPhoto": {
+          "src": "/programs/coding/student-1.png",
+          "alt": "Foto siswa pertama program coding"
+        },
+        "scratchEmbed": {
+          "projectId": "1450200268",
+          "title": "Karya Proyek Scratch Siswa 1"
+        }
+      },
+      {
+        "id": "project-2",
+        "studentInfo": {
+          "name": "Nama Siswa 2",
+          "school": "Asal Sekolah 2"
+        },
+        "studentPhoto": {
+          "src": "/programs/coding/student-2.png",
+          "alt": "Foto siswa kedua program coding"
+        },
+        "scratchEmbed": {
+          "projectId": "1432232119",
+          "title": "Karya Proyek Scratch Siswa 2"
+        }
+      }
+    ]
+  }
+}
