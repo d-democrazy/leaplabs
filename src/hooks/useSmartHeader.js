@@ -1,3 +1,4 @@
+// src/hooks/useSmartHeader.js
 import { useState, useRef, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
@@ -35,15 +36,16 @@ export function useSmartHeader({ heroId = "hero", isMenuOpen = false }) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [heroId, isMenuOpen]);
 
-  // Handle cross-page hash navigation scrolling
+  // Handle cross-page navigation & hash scrolling on ALL routes
   useEffect(() => {
-    if (pathname !== "/") return;
-
     const frameId = requestAnimationFrame(() => {
+      // Scroll to top when there is no hash or when navigating to #home
       if (!hash || hash === "#home") {
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
+
+      // Otherwise, scroll to the matching section ID on the active page
       document.querySelector(hash)?.scrollIntoView({ behavior: "smooth" });
     });
 
